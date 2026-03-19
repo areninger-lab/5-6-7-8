@@ -5,6 +5,7 @@ let gameState = 'MENU'; // MENU, DANCE_CLASSIFIER, PRACTICE, TEST
 let config = { timingThreshold: 0.2 };
 let score = 0;
 let currentSongCompleted = false;
+let lastBeatShown = -1;
 
 let correctDanceTypes = [];
 let targetBeats = [];
@@ -87,6 +88,7 @@ function loadSong(index) {
     correctDanceTypes = song.danceTypes;
     targetBeats = song.beats;
     currentSongCompleted = false;
+    lastBeatShown = -1;
 
     // Reset UI
     document.querySelectorAll('.game-mode').forEach(el => el.classList.add('hidden'));
@@ -139,9 +141,12 @@ function startPracticeCues() {
     practiceInterval = setInterval(() => {
         const currentTime = player.getCurrentTime();
         // Check if current time is near any beat
-        targetBeats.forEach(beat => {
-            if (currentTime >= beat && currentTime < beat + 0.1) {
-                showVisualCue();
+        targetBeats.forEach((beat, index) => {
+            if (currentTime >= beat && currentTime < beat + 0.2) {
+                if (lastBeatShown !== index) {
+                    showVisualCue();
+                    lastBeatShown = index;
+                }
             }
         });
     }, 50);
