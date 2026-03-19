@@ -1,0 +1,32 @@
+[
+  {
+    "youtubeUrl": "https://www.youtube.com/watch?v=p8npDG2ulKQ",
+    "title": "Singularity",
+    "danceTypes": ["Waltz"],
+    "beats": [2.5, 5.5, 8.5, 11.5]
+  },
+  {
+    "youtubeUrl": "https://www.youtube.com/watch?v=13CdKgFiiXQ",
+    "title": "Strip That Down",
+    "danceTypes": ["Cha Cha"],
+    "beats": [12.0, 14.0, 16.0, 18.0]
+  },
+  {
+    "youtubeUrl": "https://www.youtube.com/watch?v=Y_t2gNCXYbY",
+    "title": "Somethin' Stupid",
+    "danceTypes": ["Rumba"],
+    "beats": [5.0, 9.0, 13.0, 17.0]
+  },
+  {
+    "youtubeUrl": "https://www.youtube.com/watch?v=ny8Le5n8M9k",
+    "title": "Tearing Me Up",
+    "danceTypes": ["Swing"],
+    "beats": [8.0, 9.6, 11.2, 12.8]
+  },
+  {
+    "youtubeUrl": "https://www.youtube.com/watch?v=aB5YjRcgvgM",
+    "title": "Fullmetal",
+    "danceTypes": ["Foxtrot"],
+    "beats": [15.0, 18.0, 21.0, 24.0]
+  }
+]
